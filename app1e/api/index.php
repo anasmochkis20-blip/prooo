@@ -39,4 +39,4 @@ if (file_exists($file) && !is_dir($file)) {
 
 chdir($baseDir);
 require $baseDir . '/index.php';
-exit;
+
